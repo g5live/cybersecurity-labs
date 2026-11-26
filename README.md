@@ -1,3 +1,5 @@
+<img src="assets/brand/g5live.svg" width="480" alt="G5LIVE — Build · Understand · Apply">
+
 # Cybersecurity Labs
 
 A practical record of what I'm learning as I work towards penetration testing and offensive security. These notes connect networking/security foundations with Linux investigation, authorised labs and small Python projects.
