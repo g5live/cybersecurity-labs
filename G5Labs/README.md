@@ -1,4 +1,4 @@
-# G5Labs — Build · Understand · Apply
+# G5Labs — Boot · Create · Deploy
 
 My own Windows and Linux lab exercises, designed around one question: **what does this finding tell me to check next?**
 

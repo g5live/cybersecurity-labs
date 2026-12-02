@@ -2,7 +2,7 @@
 
 Practical PDF references to keep beside a lab: find the relevant command, understand when it helps and decide what to check next.
 
-**Build · Understand · Apply.** Use a sheet alongside your own evidence and reasoning, rather than treating a command or tool result as a conclusion.
+**Boot · Create · Deploy.** Use a sheet alongside your own evidence and reasoning, rather than treating a command or tool result as a conclusion.
 
 ## Choose a reference
 

@@ -1,10 +1,10 @@
-<img src="assets/brand/g5live.svg" width="480" alt="G5LIVE — Build · Understand · Apply">
+<img src="assets/brand/g5_boot.jpg" width="480" alt="G5LIVE — Boot · Create · Deploy">
 
 # Cybersecurity Labs
 
 A practical record of what I'm learning as I work towards penetration testing and offensive security. These notes connect networking/security foundations with Linux investigation, authorised labs and small Python projects.
 
-**Build · Understand · Apply:** explain the objective, collect evidence, interpret it and choose the next useful check. Tool output is a clue to investigate, not a verdict.
+**Boot · Create · Deploy:** explain the objective, collect evidence, interpret it and choose the next useful check. Tool output is a clue to investigate, not a verdict.
 
 ## Start here
 
